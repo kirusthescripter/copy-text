@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>kirus hack</title>
+  <link />
+</head>
+<body>
+<h1>kirus hacks for canvas</h1>
+<h2>(function() {
+    // chnage the word dashboard for smth like mathspace 
+    document.title = "Dashboard";
+
+  
+    document.querySelectorAll("link[rel*='icon']").forEach(el => el.remove());
+
+    //change link leave the /favicon.ico tho
+    const link = document.createElement('link');
+    link.rel = 'icon';
+    link.href = "https://canvas.education.tas.gov.au/favicon.ico";
+    document.head.appendChild(link);
+
+    console.log("hehe hack working");
+})();
+</h2>
+</body>
+</html>
